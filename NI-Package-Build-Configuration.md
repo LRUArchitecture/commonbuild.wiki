@@ -6,6 +6,8 @@ Learn more about the .nipkg control file [here](http://www.ni.com/documentation/
 
 In the **control** file you should use the *{veristand_version}* and *{nipkg_version}* expressions in the package's **name** and **version** fields.  
 
+These expressions will evaluate to version-specific values during the build process.  
+ 
 For example:  
 
 `Package: switch-custom-device-{veristand_version}`  
@@ -19,6 +21,7 @@ This is an example package configuration which should be added to the repository
 `dev_xml_path = 'Source\Custom Device XYZ.xml'`  
 `install_destination = 'documents\National Instruments\NI VeriStand {veristand_version}\Custom Devices' `  
 
+Use the *{veristand_version}* expression in the **build.toml** file in place of the VeriStand year version.  
 
 1. The **type** field should always equal 'nipkg'.
 2. The **name** field is used to generate the package name for the custom device. 
