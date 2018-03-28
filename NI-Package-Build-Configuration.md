@@ -4,7 +4,12 @@ You must also include an .nipkg **control file** in the top level of the reposit
 
 Learn more about the .nipkg control file [here](http://www.ni.com/documentation/en/ni-package-manager/1.0/manual/control-file-attributes/#GUID-16D97F2A-09D6-4F28-A33C-35D1BBEC07A8).  
 
-In the **control** file you should use the *{veristand_version}* and *{nipkg_version} expressions in the package's **name** and **version** fields.  
+In the **control** file you should use the *{veristand_version}* and *{nipkg_version}* expressions in the package's **name** and **version** fields.  
+
+For example:  
+
+`Package: switch-custom-device-{veristand_version}`
+`Version: {nipkg_version}`
 
 This is an example package configuration which should be added to the repository's **build.toml** file.
 
