@@ -6,8 +6,11 @@ Learn more about the .nipkg control file [here](http://www.ni.com/documentation/
 
 `[package]`
 `type = 'nipkg'`
+
 `name = 'xyz-custom-device-{veristand_version}'`
+
 `dev_xml_path = 'Source\Custom Device XYZ.xml'`
+
 `install_destination = 'documents\National Instruments\NI VeriStand {veristand_version}\Custom Devices' `
 
 
