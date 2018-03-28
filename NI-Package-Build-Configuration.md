@@ -8,7 +8,7 @@ In the **control** file you should use the *{veristand_version}* and *{nipkg_ver
 
 For example:  
 
-`Package: switch-custom-device-{veristand_version}`
+`Package: switch-custom-device-{veristand_version}`  
 `Version: {nipkg_version}`
 
 This is an example package configuration which should be added to the repository's **build.toml** file.
