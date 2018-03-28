@@ -2,7 +2,8 @@ Create an NI Package .nipkg file containing your custom device by adding a **pac
 
 You must also include an .nipkg **control file** in the top level of the repository. 
 
-Learn more about the .nipkg control file [here](http://www.ni.com/documentation/en/ni-package-manager/1.0/manual/control-file-attributes/#GUID-16D97F2A-09D6-4F28-A33C-35D1BBEC07A8).
+Learn more about the .nipkg control file [here](http://www.ni.com/documentation/en/ni-package-manager/1.0/manual/control-file-attributes/#GUID-16D97F2A-09D6-4F28-A33C-35D1BBEC07A8).  
+This is an example package configuration which should be added to the repository's **build.toml** file.
 
 `[package]`  
 `type = 'nipkg'`  
